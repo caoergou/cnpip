@@ -179,6 +179,10 @@ cnpip 只管理 Python 包管理器。
 - 包管理器相关代码变更会使用真实的 PDM、Poetry、Conda CLI 运行集成测试。
 - 欢迎通过 [issue](https://github.com/caoergou/cnpip/issues) 报告镜像可用性、平台兼容性和文档问题。
 
+## 作者
+
+更多项目和文章见 [itseric.dev](https://itseric.dev/)。
+
 ## 许可证
 
 本项目使用 [MIT 许可证](LICENSE)。

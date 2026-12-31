@@ -175,6 +175,10 @@ cnpip manages Python package managers only. For system package managers, contain
 - Package-manager code changes also run integration tests against real PDM, Poetry, and Conda CLIs.
 - Use [issues](https://github.com/caoergou/cnpip/issues) for mirror availability, platform compatibility, and documentation reports.
 
+## Author
+
+More projects and writing at [itseric.dev](https://itseric.dev/en/).
+
 ## License
 
 [MIT](LICENSE)
